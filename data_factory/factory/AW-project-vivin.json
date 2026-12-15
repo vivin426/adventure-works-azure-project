@@ -1,0 +1,16 @@
+{
+	"name": "AW-project-vivin",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "19c85f81-9839-44e2-aa9a-0d247a7330e7",
+		"tenantId": "ecd4be71-72d4-4aa5-9347-713feedd2334"
+	}
+}
